@@ -5,6 +5,7 @@
     defaultPackages = lib.mkForce [ ];
     systemPackages = with pkgs; [
       age
+      age-plugin-fido2-hmac
       b3sum
       dnsutils
       curl

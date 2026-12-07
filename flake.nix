@@ -61,5 +61,11 @@
         # consumer-safe alias: only the NixOS module wiring
         default = flakeModules.nixos-modules;
       };
+
+      flake.overlays.default = final: prev: {
+        age-plugin-yubikey = final.callPackage ./pkgs/age-plugin-yubikey.nix {
+          unwrapped = prev.age-plugin-yubikey;
+        };
+      };
     };
 }

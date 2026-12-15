@@ -62,10 +62,6 @@
         default = flakeModules.nixos-modules;
       };
 
-      flake.overlays.default = final: prev: {
-        age-plugin-yubikey = final.callPackage ./pkgs/age-plugin-yubikey.nix {
-          unwrapped = prev.age-plugin-yubikey;
-        };
-      };
+      flake.overlays.default = _final: _prev: { };
     };
 }

@@ -4,6 +4,7 @@
     ./maker.nix
     ./lasercut.nix
     ./floorplan.nix
+    ./serial.nix
   ];
 
   options.perSystem = flake-parts-lib.mkPerSystemOption (
